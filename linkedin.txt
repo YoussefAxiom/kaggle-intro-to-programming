@@ -1,0 +1,3 @@
+العنوان: First steps in Python: from variables to a Titanic analysis
+الوصف: The Kaggle Intro to Programming exercises rebuilt as tested functions, from arithmetic and conditionals to a small CSV survival analysis.
+المهارات: Python, Programming Fundamentals, Data Types, CSV Analysis
